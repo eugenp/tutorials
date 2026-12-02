@@ -18,6 +18,7 @@
         <module>jfr</module>
         <!-- <module>mongo-db</module> --> <!-- JAVA-42048 -->
         <module>quarkus</module>
+        <module>quarkus-4-whats-new</module>
         <module>quarkus-citrus</module>
         <module>quarkus-clientbasicauth</module>
         <module>quarkus-extension</module>
