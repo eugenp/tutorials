@@ -15,11 +15,10 @@ public class TodoWriteTool {
 
     @Tool(description = "Create or update the structured todo list for the "
         + "current session, replacing any previous list")
-    public List<TodoItem> todoWrite(
+    public void todoWrite(
         @ToolParam(description = "The full list of todo items, including "
             + "unchanged ones") List<TodoItem> todos) {
         todoService.write(todos);
-        return todos;
     }
 
     @Tool(description = "Read the current todo list for the session")
