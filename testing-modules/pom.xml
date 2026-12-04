@@ -58,6 +58,7 @@
         <module>selenium</module>
         <module>selenium-2</module>
         <module>selenium-3</module>
+        <module>selenium-3/webdrivermanager</module>
         <module>selenium-4</module>
         <module>selenium-testng</module>
         <module>spring-mockito</module>
