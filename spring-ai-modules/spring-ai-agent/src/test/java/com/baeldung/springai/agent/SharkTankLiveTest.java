@@ -54,7 +54,7 @@ class SharkTankLiveTest {
     }
 
     @Test
-    void whenFounderAcceptsAnOffer_thenEpisodeWrapsUpWithTheDeal() {
+    void whenFounderAcceptsAnOffer_thenPitchWrapsUpWithTheDeal() {
         var pitchResponse = pitchController
             .pitch(new PitchController.PitchRequest(SMART_HELMET_PITCH))
             .getBody();
@@ -71,13 +71,13 @@ class SharkTankLiveTest {
             .decide(pitchResponse.pitchId(), decision)
             .getBody();
 
-        assertThat(decisionResponse.episodeWrapUp())
+        assertThat(decisionResponse.pitchWrapUp())
             .isNotBlank()
             .contains(interestedShark);
     }
 
     @Test
-    void whenFounderWalksAway_thenEpisodeWrapsUpWithoutADeal() {
+    void whenFounderWalksAway_thenPitchWrapsUpWithoutADeal() {
         var pitchResponse = pitchController
             .pitch(new PitchController.PitchRequest(SMART_HELMET_PITCH))
             .getBody();
@@ -87,7 +87,7 @@ class SharkTankLiveTest {
             .decide(pitchResponse.pitchId(), decision)
             .getBody();
 
-        assertThat(decisionResponse.episodeWrapUp())
+        assertThat(decisionResponse.pitchWrapUp())
             .isNotBlank();
     }
 }

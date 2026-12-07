@@ -40,15 +40,15 @@ class PitchController {
         @PathVariable("pitchId") String pitchId,
         @RequestBody FounderDecision decision
     ) {
-        String episodeWrapUp = sharkTankAgent
+        String pitchWrapUp = sharkTankAgent
             .resumeResult(new RunIdentification(pitchId, pitchId), decision)
             .output();
-        return ResponseEntity.ok(new DecisionResponse(episodeWrapUp));
+        return ResponseEntity.ok(new DecisionResponse(pitchWrapUp));
     }
 
     record PitchRequest(String pitch) {}
 
     record PitchResponse(String pitchId, List<Offer> offers) {}
 
-    record DecisionResponse(String episodeWrapUp) {}
+    record DecisionResponse(String pitchWrapUp) {}
 }

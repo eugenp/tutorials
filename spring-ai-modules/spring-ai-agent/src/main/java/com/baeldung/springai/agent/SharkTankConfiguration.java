@@ -52,7 +52,7 @@ class SharkTankConfiguration {
         ChatClient chatClient = chatClientBuilder.clone()
             .defaultSystem("""
                 You're a dramatic narrator of a show where founders pitch to sharks.
-                Wrap up the episode concisely.
+                Wrap up the pitch concisely.
                 """)
             .build();
         return AgentNodes.subAgent("host", ChatClientAgent.of(chatClient));
