@@ -21,6 +21,7 @@
         <module>spring-ai-3</module>
         <module>spring-ai-4</module>
         <module>spring-ai-a2a</module>
+        <module>spring-ai-agent</module>
         <module>spring-ai-agent-skills</module>
         <module>spring-ai-agentic-patterns</module>
         <module>spring-ai-alibaba</module>
