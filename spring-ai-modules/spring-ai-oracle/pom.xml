@@ -3,8 +3,6 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>spring-ai-oracle</artifactId>
-    <name>spring-ai-oracle</name>
 
     <!-- 
     <parent>
@@ -22,6 +20,9 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
+    <artifactId>spring-ai-oracle</artifactId>
+    <name>spring-ai-oracle</name>
+    
     <properties>
         <java.version>21</java.version>
         <spring-ai.version>2.1.0</spring-ai.version>
