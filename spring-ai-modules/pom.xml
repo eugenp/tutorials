@@ -34,7 +34,7 @@
 <!--        <module>spring-ai-mcp-oauth</module>--><!-- test failures -->
         <module>spring-ai-multiple-llms</module>
         <module>spring-ai-openai</module>
-        <module>spring-ai-oracle</module>
+        <module>spring-ai-oracle-genai</module>
         <module>spring-ai-rag</module>
         <module>spring-ai-recursive-advisors</module>
         <module>spring-ai-semantic-caching</module>

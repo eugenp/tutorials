@@ -20,8 +20,8 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>spring-ai-oracle</artifactId>
-    <name>spring-ai-oracle</name>
+    <artifactId>spring-ai-oracle-genai</artifactId>
+    <name>spring-ai-oracle-genai</name>
     
     <properties>
         <java.version>21</java.version>
