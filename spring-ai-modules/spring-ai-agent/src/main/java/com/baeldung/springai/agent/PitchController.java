@@ -27,7 +27,7 @@ class PitchController {
         String pitchId = UUID.randomUUID().toString();
         try {
             sharkTankAgent.result(request.pitch(), new RunIdentification(pitchId, pitchId));
-            throw new IllegalStateException();
+            throw new IllegalStateException("Expected the workflow to pause for the founder's decision");
         } catch (InteractionRequiredException exception) {
             Offers offers = (Offers) exception.getPayload();
             var response = new PitchResponse(pitchId, offers.offers());
