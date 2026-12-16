@@ -16,6 +16,4 @@ public interface BookRepository extends RecordRepository<Book> {
     @Query("from Book order by title")
     List<Book> findAllSortedByTitle();
 
-    @Query("select count(b) from Book b")
-    long countBooks();
 }
