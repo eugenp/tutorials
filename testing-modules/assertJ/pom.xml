@@ -20,6 +20,7 @@
             <version>${assertj-guava.version}</version>
         </dependency>
     </dependencies>
+
     <properties>
         <assertj-guava.version>3.4.0</assertj-guava.version>
     </properties>

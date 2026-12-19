@@ -4,16 +4,10 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.scrollelementintoview</groupId>
     <artifactId>scrollelementintoview</artifactId>
-    <packaging>jar</packaging>
     <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
     <name>scrollelementintoview</name>
     <url>http://maven.apache.org</url>
-
-    <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
 
     <dependencies>
         <!-- Selenium Java -->
@@ -53,4 +47,10 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
 </project>

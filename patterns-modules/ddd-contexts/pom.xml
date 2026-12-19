@@ -6,8 +6,8 @@
     <groupId>com.baeldung.dddcontexts</groupId>
     <artifactId>ddd-contexts</artifactId>
     <version>1.0</version>
-    <name>ddd-contexts</name>
     <packaging>pom</packaging>
+    <name>ddd-contexts</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

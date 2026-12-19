@@ -2,6 +2,10 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <groupId>com.baeldung</groupId>
+    <artifactId>spring-ai-alibaba-graph</artifactId>
+    <version>0.0.1</version>
+    <name>spring-ai-alibaba-graph</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -10,10 +14,17 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <groupId>com.baeldung</groupId>
-    <artifactId>spring-ai-alibaba-graph</artifactId>
-    <version>0.0.1</version>
-    <name>spring-ai-alibaba-graph</name>
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>${spring-ai.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
     <dependencies>
         <dependency>
@@ -37,26 +48,6 @@
         </dependency>
     </dependencies>
 
-    <dependencyManagement>
-        <dependencies>
-            <dependency>
-                <groupId>org.springframework.ai</groupId>
-                <artifactId>spring-ai-bom</artifactId>
-                <version>${spring-ai.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
-    <properties>
-        <java.version>21</java.version>
-        <junit-jupiter.version>6.0.3</junit-jupiter.version>
-        <spring-boot.version>4.0.6</spring-boot.version>
-        <spring-ai.version>2.0.1</spring-ai.version>
-        <spring-ai-alibaba.version>1.1.2.3</spring-ai-alibaba.version>
-    </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -65,4 +56,12 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>21</java.version>
+        <junit-jupiter.version>6.0.3</junit-jupiter.version>
+        <spring-boot.version>4.0.6</spring-boot.version>
+        <spring-ai.version>2.0.1</spring-ai.version>
+        <spring-ai-alibaba.version>1.1.2.3</spring-ai-alibaba.version>
+    </properties>
 </project>

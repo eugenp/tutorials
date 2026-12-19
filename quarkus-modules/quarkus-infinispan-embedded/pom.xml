@@ -4,19 +4,12 @@
     <groupId>com.baeldung.quarkus</groupId>
     <artifactId>quarkus-infinispan-embedded</artifactId>
     <version>1.0.0-SNAPSHOT</version>
+
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>quarkus-modules</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
-
-    <properties>
-        <quarkus.platform.version>3.15.6</quarkus.platform.version>
-        <quarkus.infinispan.version>1.1.0</quarkus.infinispan.version>
-        <infinispan.commons.version>15.0.15.Final</infinispan.commons.version>
-        <skipITs>true</skipITs>
-        <junit-jupiter.version>5.10.2</junit-jupiter.version>
-    </properties>
 
     <dependencyManagement>
         <dependencies>
@@ -36,11 +29,11 @@
             <artifactId>quarkus-infinispan-embedded</artifactId>
             <version>${quarkus.infinispan.version}</version>
         </dependency>
-		<dependency>
-		    <groupId>org.infinispan</groupId>
-		    <artifactId>infinispan-commons</artifactId>
-		    <version>${infinispan.commons.version}</version>
-		</dependency>        
+        <dependency>
+            <groupId>org.infinispan</groupId>
+            <artifactId>infinispan-commons</artifactId>
+            <version>${infinispan.commons.version}</version>
+        </dependency>
         <dependency>
             <groupId>io.quarkus</groupId>
             <artifactId>quarkus-arc</artifactId>
@@ -86,6 +79,14 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <quarkus.platform.version>3.15.6</quarkus.platform.version>
+        <quarkus.infinispan.version>1.1.0</quarkus.infinispan.version>
+        <infinispan.commons.version>15.0.15.Final</infinispan.commons.version>
+        <skipITs>true</skipITs>
+        <junit-jupiter.version>5.10.2</junit-jupiter.version>
+    </properties>
 
     <profiles>
         <profile>

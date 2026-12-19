@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spf4j-core-app</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spf4j-core-app</name>
     <packaging>jar</packaging>
+    <name>spf4j-core-app</name>
 
     <parent>
         <groupId>com.baeldung.spf4j</groupId>

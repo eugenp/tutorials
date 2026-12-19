@@ -57,6 +57,7 @@
         <spring-boot.version>2.7.1</spring-boot.version>
         <spring-native.version>0.12.1</spring-native.version>
     </properties>
+
     <!-- Experimental dependency in this repository cannot rely on Maven Central alone -->
     <repositories>
         <repository>

@@ -6,8 +6,8 @@
     <groupId>com.baeldung</groupId>
     <artifactId>parent-boot-1</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>parent-boot-1</name>
     <packaging>pom</packaging>
+    <name>parent-boot-1</name>
     <description>Parent for all Spring Boot 1.x modules</description>
 
     <dependencyManagement>

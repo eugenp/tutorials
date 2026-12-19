@@ -5,20 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>hibernate-annotations-3</artifactId>
     <version>0.1-SNAPSHOT</version>
-    <name>hibernate-annotations-3</name>
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <configuration>
-                    <source>9</source>
-                    <target>9</target>
-                </configuration>
-            </plugin>
-        </plugins>
-    </build>
     <packaging>jar</packaging>
+    <name>hibernate-annotations-3</name>
     <description>Hibernate annotations module, part 3</description>
 
     <parent>
@@ -39,6 +27,19 @@
             <version>${h2.version}</version>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <configuration>
+                    <source>9</source>
+                    <target>9</target>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 
     <properties>
         <hibernate-core.version>7.3.1.Final</hibernate-core.version>

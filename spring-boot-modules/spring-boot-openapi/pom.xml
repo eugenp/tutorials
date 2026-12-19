@@ -4,8 +4,8 @@
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-boot-openapi</artifactId>
-    <name>spring-boot-openapi</name>
     <packaging>jar</packaging>
+    <name>spring-boot-openapi</name>
     <description>OpenAPI Generator module</description>
 
     <parent>
@@ -15,12 +15,11 @@
         <relativePath/>
     </parent>
 
-
-<!--    <parent>-->
-<!--        <groupId>com.baeldung.spring-boot-modules</groupId>-->
-<!--        <artifactId>spring-boot-modules</artifactId>-->
-<!--        <version>1.0.0-SNAPSHOT</version>-->
-<!--    </parent>-->
+    <!--    <parent>-->
+    <!--        <groupId>com.baeldung.spring-boot-modules</groupId>-->
+    <!--        <artifactId>spring-boot-modules</artifactId>-->
+    <!--        <version>1.0.0-SNAPSHOT</version>-->
+    <!--    </parent>-->
 
     <dependencies>
         <dependency>

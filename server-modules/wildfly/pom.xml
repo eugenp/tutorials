@@ -6,8 +6,8 @@
     <groupId>org.springframework</groupId>
     <artifactId>wildfly</artifactId>
     <version>0.1.0</version>
-    <name>wildfly</name>
     <packaging>war</packaging>
+    <name>wildfly</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

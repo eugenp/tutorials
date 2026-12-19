@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.undertow</groupId>
     <artifactId>undertow</artifactId>
-    <name>undertow</name>
     <packaging>jar</packaging>
+    <name>undertow</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

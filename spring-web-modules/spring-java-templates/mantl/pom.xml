@@ -4,8 +4,8 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>mantl</artifactId>
-    <name>mantl</name>
     <packaging>jar</packaging>
+    <name>mantl</name>
     <description>Spring Java Templates Module - ManTL</description>
 
     <parent>

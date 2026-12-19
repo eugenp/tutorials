@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-boot-mvc-birt</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-boot-mvc-birt</name>
     <packaging>jar</packaging>
+    <name>spring-boot-mvc-birt</name>
     <description>Module For Spring Boot Integration with BIRT</description>
 
     <parent>

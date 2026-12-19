@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-boot-caching</artifactId>
     <version>0.1-SNAPSHOT</version>
-    <name>spring-boot-caching</name>
     <packaging>war</packaging>
+    <name>spring-boot-caching</name>
 
     <parent>
         <groupId>com.baeldung.spring-boot-modules</groupId>
@@ -67,10 +67,10 @@
         </dependency>
 
         <!-- 
-        2. Explicitly define Spring Framework dependencies at version 6.2.11 
+        2. Explicitly define Spring Framework dependencies at version 6.2.11
         (Required by user for spring-context and spring-context-support)
-        We also include spring-core, spring-beans, and spring-web/spring-webmvc 
-        explicitly to guarantee compatible versions for classes like 
+        We also include spring-core, spring-beans, and spring-web/spring-webmvc
+        explicitly to guarantee compatible versions for classes like
         AnnotationConfigUtils (context) and CollectionUtils (core/beans).
         -->
         <dependency>
@@ -115,7 +115,7 @@
             <groupId>org.springframework</groupId>
             <artifactId>spring-test</artifactId>
             <!-- Note: spring-test version should be managed consistently, but we leave 
-                 it to the parent for simplicity since it's only test scoped. 
+                 it to the parent for simplicity since it's only test scoped.
                  If test issues arise, explicitly set the version here. -->
             <scope>test</scope>
         </dependency>

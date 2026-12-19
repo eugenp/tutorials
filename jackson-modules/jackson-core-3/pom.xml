@@ -3,20 +3,13 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>jackson-core-3</artifactId>
+
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>jackson-modules</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
-
-    <artifactId>jackson-core-3</artifactId>
-
-    <properties>
-        <maven.compiler.release>17</maven.compiler.release>
-        <maven.compiler.source>${maven.compiler.release}</maven.compiler.source>
-        <maven.compiler.target>${maven.compiler.release}</maven.compiler.target>
-        <jackson3.version>3.2.1</jackson3.version>
-    </properties>
 
     <dependencies>
         <dependency>
@@ -31,5 +24,12 @@
             <version>${jackson3.version}</version>
         </dependency>
     </dependencies>
+
+    <properties>
+        <maven.compiler.release>17</maven.compiler.release>
+        <maven.compiler.source>${maven.compiler.release}</maven.compiler.source>
+        <maven.compiler.target>${maven.compiler.release}</maven.compiler.target>
+        <jackson3.version>3.2.1</jackson3.version>
+    </properties>
 
 </project>

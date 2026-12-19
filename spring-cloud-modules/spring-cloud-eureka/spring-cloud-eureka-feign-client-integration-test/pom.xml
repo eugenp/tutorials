@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-cloud-eureka-feign-client-integration-test</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>spring-cloud-eureka-feign-client-integration-test</name>
     <packaging>jar</packaging>
+    <name>spring-cloud-eureka-feign-client-integration-test</name>
     <description>Spring Cloud Eureka - Feign Client Integration Tests</description>
 
     <parent>

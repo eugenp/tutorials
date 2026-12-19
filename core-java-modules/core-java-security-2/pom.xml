@@ -33,7 +33,7 @@
             <groupId>org.openjdk.jmh</groupId>
             <artifactId>jmh-generator-annprocess</artifactId>
             <version>${jmh-generator-annprocess.version}</version>
-            </dependency>
+        </dependency>
     </dependencies>
 
     <build>

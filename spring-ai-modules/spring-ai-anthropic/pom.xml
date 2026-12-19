@@ -3,6 +3,8 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>spring-ai-anthropic</artifactId>
+    <name>spring-ai-anthropic</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -11,8 +13,17 @@
         <relativePath>../pom.xml</relativePath>
     </parent>
 
-    <artifactId>spring-ai-anthropic</artifactId>
-    <name>spring-ai-anthropic</name>
+    <dependencyManagement>
+        <dependencies>
+            <dependency>
+                <groupId>org.springframework.ai</groupId>
+                <artifactId>spring-ai-bom</artifactId>
+                <version>${spring-ai.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
     <dependencies>
         <dependency>
@@ -29,24 +40,6 @@
             <scope>test</scope>
         </dependency>
     </dependencies>
-    <dependencyManagement>
-        <dependencies>
-            <dependency>
-                <groupId>org.springframework.ai</groupId>
-                <artifactId>spring-ai-bom</artifactId>
-                <version>${spring-ai.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
-        </dependencies>
-    </dependencyManagement>
-
-    <properties>
-        <java.version>21</java.version>
-        <spring-ai.version>2.0.1</spring-ai.version>
-        <spring-boot.version>3.5.13</spring-boot.version>
-        <logback.version>1.5.18</logback.version>
-    </properties>
 
     <build>
         <plugins>
@@ -56,4 +49,11 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-ai.version>2.0.1</spring-ai.version>
+        <spring-boot.version>3.5.13</spring-boot.version>
+        <logback.version>1.5.18</logback.version>
+    </properties>
 </project>

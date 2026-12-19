@@ -9,7 +9,7 @@
     <packaging>jar</packaging>
     <name>spring-webflux-amqp</name>
     <description>Spring WebFlux AMQP Sample</description>
-   
+
     <parent>
         <groupId>com.baeldung.spring.reactive</groupId>
         <artifactId>spring-reactive-modules</artifactId>

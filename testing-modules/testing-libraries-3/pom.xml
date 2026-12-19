@@ -118,7 +118,6 @@
         </plugins>
     </build>
 
-
     <properties>
         <cucumber.version>4.8.0</cucumber.version>
         <system-lambda.version>1.0.0</system-lambda.version>

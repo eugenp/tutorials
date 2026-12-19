@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>error-prone-library</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>error-prone-library</name>
     <packaging>pom</packaging>
+    <name>error-prone-library</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

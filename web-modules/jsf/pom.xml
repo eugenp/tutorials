@@ -73,7 +73,6 @@
             <version>${jakarta.annotation-api.version}</version>
         </dependency>
 
-
     </dependencies>
 
     <build>

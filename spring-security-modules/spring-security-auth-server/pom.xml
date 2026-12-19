@@ -2,6 +2,7 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>spring-security-auth-server</artifactId>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -9,20 +10,6 @@
         <relativePath>../../parent-boot-4</relativePath>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
-
-    <artifactId>spring-security-auth-server</artifactId>
-    <properties>
-        <java.version>21</java.version>
-        <spring-boot.version>4.0.5</spring-boot.version>
-        <logback.version>1.5.22</logback.version>
-        <junit-jupiter.version>6.0.1</junit-jupiter.version>
-        <mockito.version>5.20.0</mockito.version>
-        <hamcrest.version>3.0</hamcrest.version>
-        <assertj.version>3.27.6</assertj.version>
-        <org.slf4j.version>2.0.17</org.slf4j.version>
-        <junit-platform.version>6.0.1</junit-platform.version>
-        <jsoup.version>1.22.2</jsoup.version>
-    </properties>
 
     <dependencies>
         <dependency>
@@ -83,5 +70,18 @@
             </plugins>
         </pluginManagement>
     </build>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-boot.version>4.0.5</spring-boot.version>
+        <logback.version>1.5.22</logback.version>
+        <junit-jupiter.version>6.0.1</junit-jupiter.version>
+        <mockito.version>5.20.0</mockito.version>
+        <hamcrest.version>3.0</hamcrest.version>
+        <assertj.version>3.27.6</assertj.version>
+        <org.slf4j.version>2.0.17</org.slf4j.version>
+        <junit-platform.version>6.0.1</junit-platform.version>
+        <jsoup.version>1.22.2</jsoup.version>
+    </properties>
 
 </project>

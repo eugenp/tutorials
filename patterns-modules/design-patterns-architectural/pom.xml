@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>design-patterns-architectural</artifactId>
     <version>1.0</version>
-    <name>design-patterns-architectural</name>
     <packaging>jar</packaging>
+    <name>design-patterns-architectural</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.hibernate7</groupId>
     <artifactId>hibernate7</artifactId>
-    <name>hibernate7</name>
     <packaging>jar</packaging>
+    <name>hibernate7</name>
     <description>Demo Application to demonstrate hibernate7 related features</description>
 
     <parent>

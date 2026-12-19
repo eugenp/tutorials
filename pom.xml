@@ -7,8 +7,8 @@
     <groupId>com.baeldung</groupId>
     <artifactId>parent-modules</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>parent-modules</name>
     <packaging>pom</packaging>
+    <name>parent-modules</name>
 
     <dependencies>
         <!-- logging -->
@@ -364,7 +364,6 @@
 
         </profile>
 
-
         <profile>
             <id>default-heavy</id>
             <build>
@@ -583,7 +582,7 @@
                 <java.version>17</java.version>
                 <maven.compiler.source>17</maven.compiler.source>
                 <maven.compiler.target>17</maven.compiler.target>
-				<maven.compiler.release>17</maven.compiler.release>
+                <maven.compiler.release>17</maven.compiler.release>
             </properties>
 
         </profile>
@@ -723,10 +722,10 @@
                 <module>libraries-files</module>
                 <module>libraries-formatting</module>
                 <module>libraries-http</module>
-		        <module>libraries-http-2</module>
-	            <module>libraries-http-3</module>
+                <module>libraries-http-2</module>
+                <module>libraries-http-3</module>
                 <module>libraries-io</module>
-				<module>libraries-email</module>
+                <module>libraries-email</module>
                 <module>libraries-llms</module>
                 <module>libraries-llms-2</module>
                 <module>libraries-open-telemetry</module>
@@ -1062,7 +1061,6 @@
 
         </profile>
 
-
         <profile>
             <id>integration-jdk17</id>
             <build>
@@ -1115,7 +1113,7 @@
                 <java.version>17</java.version>
                 <maven.compiler.source>17</maven.compiler.source>
                 <maven.compiler.target>17</maven.compiler.target>
-				<maven.compiler.release>17</maven.compiler.release>
+                <maven.compiler.release>17</maven.compiler.release>
             </properties>
 
         </profile>
@@ -1252,7 +1250,7 @@
                 <module>libraries-http-2</module>
                 <module>libraries-http-3</module>
                 <module>libraries-io</module>
-				<module>libraries-email</module>
+                <module>libraries-email</module>
                 <module>libraries-llms</module>
                 <module>libraries-llms-2</module>
                 <module>libraries-open-telemetry</module>
@@ -1367,7 +1365,7 @@
                 <module>web-modules</module>
                 <module>webrtc</module>
                 <module>xml-modules</module>
-				<module>java-mcp</module>
+                <module>java-mcp</module>
             </modules>
 
             <properties>
@@ -1561,7 +1559,6 @@
             </properties>
 
         </profile>
-
 
         <profile>
             <id>live-all</id>

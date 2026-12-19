@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>design-patterns-functional</artifactId>
     <version>1.0</version>
-    <name>design-patterns-functional</name>
     <packaging>jar</packaging>
+    <name>design-patterns-functional</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

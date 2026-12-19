@@ -52,13 +52,6 @@
         </dependency>
     </dependencies>
 
-    <properties>
-        <java.version>17</java.version>
-        <spring-boot.repackage.skip>true</spring-boot.repackage.skip>
-        <!-- the *IntTest classes start Testcontainers (Docker), so failsafe skips them unless -Pintegration -->
-        <skipITs>true</skipITs>
-    </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -92,6 +85,13 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>17</java.version>
+        <spring-boot.repackage.skip>true</spring-boot.repackage.skip>
+        <!-- the *IntTest classes start Testcontainers (Docker), so failsafe skips them unless -Pintegration -->
+        <skipITs>true</skipITs>
+    </properties>
 
     <profiles>
         <profile>

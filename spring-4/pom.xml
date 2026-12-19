@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>spring-4</groupId>
     <artifactId>spring-4</artifactId>
-    <name>spring-4</name>
     <packaging>jar</packaging>
+    <name>spring-4</name>
 
     <parent>
         <!-- this module uses legacy Spring features, so can't upgrade to boot-2 -->

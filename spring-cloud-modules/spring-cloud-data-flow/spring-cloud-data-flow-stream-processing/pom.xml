@@ -6,8 +6,8 @@
     <groupId>com.baeldung</groupId>
     <artifactId>spring-cloud-data-flow-stream-processing</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-cloud-data-flow-stream-processing</name>
     <packaging>pom</packaging>
+    <name>spring-cloud-data-flow-stream-processing</name>
 
     <parent>
         <groupId>com.baeldung.spring.cloud</groupId>

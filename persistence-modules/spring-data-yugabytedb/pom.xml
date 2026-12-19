@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-data-yugabytedb</artifactId>
     <version>1.0</version>
-    <name>spring-data-yugabytedb</name>
     <packaging>jar</packaging>
+    <name>spring-data-yugabytedb</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -15,9 +15,6 @@
         <relativePath>../../parent-boot-3</relativePath>
     </parent>
 
-    <properties>
-        <start-class>com.baeldung.Main</start-class>
-    </properties>
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -51,5 +48,9 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <start-class>com.baeldung.Main</start-class>
+    </properties>
 
 </project>

@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <groupId>com.baeldung.cn1tutorial</groupId>
+    <artifactId>dailyroutine-common</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
     <parent>
         <groupId>com.baeldung.cn1tutorial</groupId>
         <artifactId>dailyroutine</artifactId>
         <version>1.0-SNAPSHOT</version>
     </parent>
-    <groupId>com.baeldung.cn1tutorial</groupId>
-    <artifactId>dailyroutine-common</artifactId>
-    <version>1.0-SNAPSHOT</version>
-    <packaging>jar</packaging>
 
     <!-- Add your cn1lib dependencies to this section -->
     <dependencies>
@@ -24,13 +25,13 @@
         </dependency>
 
         <dependency>
-  <artifactId>dailyroutine-NativeLogsReader</artifactId>
-  <groupId>com.baeldung.cn1tutorial</groupId>
-  <version>1.0-SNAPSHOT</version>
-  <type>pom</type>
-</dependency>
+            <artifactId>dailyroutine-NativeLogsReader</artifactId>
+            <groupId>com.baeldung.cn1tutorial</groupId>
+            <version>1.0-SNAPSHOT</version>
+            <type>pom</type>
+        </dependency>
 
-<!-- INJECT DEPENDENCIES -->
+        <!-- INJECT DEPENDENCIES -->
     </dependencies>
 
     <!-- The following are profiles to cover special cases -->
@@ -39,53 +40,53 @@
         <!-- A profile to install Codename One support libraries to your home directory
             if they aren't installed yet. -->
         <profile>
-        <id>install-codenameone</id>
-        <activation><file><missing>${user.home}/.codenameone/guibuilder.jar</missing></file></activation>
-        <build>
-            <plugins>
-                <plugin>
-                    <groupId>org.apache.maven.plugins</groupId>
-                    <artifactId>maven-antrun-plugin</artifactId>
+            <id>install-codenameone</id>
+            <activation><file><missing>${user.home}/.codenameone/guibuilder.jar</missing></file></activation>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-antrun-plugin</artifactId>
 
-                    <executions>
-                        <execution>
-                            <phase>validate</phase>
-                            <goals>
-                                <goal>run</goal>
-                            </goals>
-                            <configuration>
+                        <executions>
+                            <execution>
+                                <phase>validate</phase>
+                                <goals>
+                                    <goal>run</goal>
+                                </goals>
+                                <configuration>
 
-                                <target name="install-cn1">
-                                    <available file="${user.home}/.codenameone/guibuilder.jar" property="codenameone.present"/>
+                                    <target name="install-cn1">
+                                        <available file="${user.home}/.codenameone/guibuilder.jar" property="codenameone.present"/>
 
-                                    <mkdir dir="${user.home}/.codenameone"/>
-                                    <mkdir dir="${project.build.directory}/codenameone/tmpProject"/>
-                                    <!-- usetimestamp re-downloads UpdateCodenameOne.jar when the
-                                         remote is newer than the local copy; skipexisting="true"
-                                         pinned users to whatever stale copy was first downloaded
-                                         and led to outdated guibuilder/designer jars. -->
-                                    <get src="https://www.codenameone.com/files/updates/UpdateCodenameOne.jar"
-                                         dest="${user.home}/UpdateCodenameOne.jar"
-                                         usetimestamp="true"
-                                         ignoreerrors="true"/>
+                                        <mkdir dir="${user.home}/.codenameone"/>
+                                        <mkdir dir="${project.build.directory}/codenameone/tmpProject"/>
+                                        <!-- usetimestamp re-downloads UpdateCodenameOne.jar when the
+                                             remote is newer than the local copy; skipexisting="true"
+                                             pinned users to whatever stale copy was first downloaded
+                                             and led to outdated guibuilder/designer jars. -->
+                                        <get src="https://www.codenameone.com/files/updates/UpdateCodenameOne.jar"
+                                             dest="${user.home}/UpdateCodenameOne.jar"
+                                             usetimestamp="true"
+                                             ignoreerrors="true"/>
 
-                                    <get src="https://github.com/codenameone/CodenameOne/raw/refs/heads/master/maven/UpdateCodenameOne.jar"
-                                         dest="${user.home}/UpdateCodenameOne.jar"
-                                         usetimestamp="true"
-                                         ignoreerrors="false"/>
-                                    <java jar="${user.home}/UpdateCodenameOne.jar" fork="true">
-                                        <arg value="${project.build.directory}/codenameone/tmpProject"/>
-                                        <arg value="force"/>
-                                    </java>
-                                </target>
-                            </configuration>
-                        </execution>
-                    </executions>
-                </plugin>
-            </plugins>
-        </build>
+                                        <get src="https://github.com/codenameone/CodenameOne/raw/refs/heads/master/maven/UpdateCodenameOne.jar"
+                                             dest="${user.home}/UpdateCodenameOne.jar"
+                                             usetimestamp="true"
+                                             ignoreerrors="false"/>
+                                        <java jar="${user.home}/UpdateCodenameOne.jar" fork="true">
+                                            <arg value="${project.build.directory}/codenameone/tmpProject"/>
+                                            <arg value="force"/>
+                                        </java>
+                                    </target>
+                                </configuration>
+                            </execution>
+                        </executions>
+                    </plugin>
+                </plugins>
+            </build>
 
-    </profile>
+        </profile>
         <!-- A profile to add kotlin support.  Activated if the src/main/kotlin
             directory exists -->
         <profile>
@@ -106,7 +107,7 @@
                     <artifactId>kotlin-stdlib</artifactId>
                     <version>${kotlin.version}</version>
                 </dependency>
-        
+
                 <!-- https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-annotations-jvm -->
                 <!-- https://mvnrepository.com/artifact/org.jetbrains/annotations -->
                 <dependency>
@@ -163,8 +164,8 @@
                             </execution>
                             <execution>
                                 <id>test-compile</id>
-                                <goals> 
-                                    <goal>test-compile</goal> 
+                                <goals>
+                                    <goal>test-compile</goal>
                                 </goals>
                                 <configuration>
                                     <sourceDirs>
@@ -182,10 +183,9 @@
                 </plugins>
             </build>
         </profile>
-        
 
         <profile>
-            
+
             <id>javase</id>
             <activation>
                 <property>
@@ -222,16 +222,16 @@
             <!-- 
                 For running in simulator in process use:
                 mvn cn1:java -P simulator
-                            
+
                 Fro running in simulator in forked process use:
                 mvn cn1:simulator -P simulator
             -->
-                
+
             <id>simulator</id>
             <properties>
                 <codename1.targetPlatform>javase</codename1.targetPlatform>
             </properties>
-            
+
         </profile>
         <profile>
             <!--
@@ -242,7 +242,7 @@
             <properties>
                 <!-- Build server target type -->
                 <codename1.targetType>iphone</codename1.targetType>
-                
+
                 <!-- Used for identifying native interfaces.  Should match correct subdirectory of native -->
                 <codename1.targetPlatform>ios</codename1.targetPlatform>
             </properties>
@@ -257,7 +257,7 @@
                 <!-- Build server target type -->
                 <codename1.targetType>iphone</codename1.targetType>
                 <codename1.production>true</codename1.production>
-                
+
                 <!-- Used for identifying native interfaces.  Should match correct subdirectory of native -->
                 <codename1.targetPlatform>ios</codename1.targetPlatform>
                 <codename1.appStoreBuild>true</codename1.appStoreBuild>
@@ -386,8 +386,6 @@
 
         </plugins>
 
-
     </build>
 
-    
 </project>

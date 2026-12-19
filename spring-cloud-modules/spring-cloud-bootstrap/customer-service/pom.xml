@@ -6,8 +6,8 @@
     <groupId>com.baeldung.customerservice</groupId>
     <artifactId>customer-service</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>customer-service</name>
     <packaging>jar</packaging>
+    <name>customer-service</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

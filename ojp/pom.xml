@@ -6,8 +6,8 @@
     <groupId>com.baeldung.ojp</groupId>
     <artifactId>ojp</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>ojp</name>
     <packaging>pom</packaging>
+    <name>ojp</name>
     <description>Parent for all OJP (Open JDBC Proxy) modules</description>
 
     <parent>

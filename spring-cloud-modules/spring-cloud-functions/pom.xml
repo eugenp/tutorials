@@ -6,8 +6,8 @@
     <groupId>com.baeldung.spring</groupId>
     <artifactId>spring-cloud-functions</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-cloud-functions</name>
     <packaging>jar</packaging>
+    <name>spring-cloud-functions</name>
     <description>Demo project for Spring Cloud Function</description>
 
     <parent>

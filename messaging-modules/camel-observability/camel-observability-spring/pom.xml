@@ -3,17 +3,13 @@
          xmlns="http://maven.apache.org/POM/4.0.0"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>camel-observability-spring</artifactId>
+
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>camel-observability</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
-
-    <artifactId>camel-observability-spring</artifactId>
-
-    <properties>
-        <java.version>17</java.version>
-    </properties>
 
     <dependencyManagement>
         <dependencies>
@@ -103,5 +99,9 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>17</java.version>
+    </properties>
 
 </project>

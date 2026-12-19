@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>design-patterns-singleton</artifactId>
     <version>1.0</version>
-    <name>design-patterns-singleton</name>
     <packaging>jar</packaging>
+    <name>design-patterns-singleton</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

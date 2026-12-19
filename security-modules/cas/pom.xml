@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.cas</groupId>
     <artifactId>cas</artifactId>
-    <name>cas</name>
     <packaging>pom</packaging>
+    <name>cas</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
