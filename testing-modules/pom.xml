@@ -38,6 +38,7 @@
         <module>junit-5-basics-2</module>
         <module>junit-5</module>
         <module>junit-5-annotations</module>
+        <module>junit-6</module>
         <module>junit5-migration</module>
         <module>k6</module>
         <module>load-testing-comparison</module>
@@ -57,6 +58,7 @@
         <module>selenium</module>
         <module>selenium-2</module>
         <module>selenium-3</module>
+        <module>selenium-3/webdrivermanager</module>
         <module>selenium-4</module>
         <module>selenium-testng</module>
         <module>spring-mockito</module>
