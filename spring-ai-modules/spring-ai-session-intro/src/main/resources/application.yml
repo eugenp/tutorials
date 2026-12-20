@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: spring-ai-session-support-chatbot
+
+  datasource:
+    # In-memory H2: sessions live only in the running JVM and nothing is written to disk,
+    # so every ticket is gone when the app stops. DB_CLOSE_DELAY=-1 keeps the database
+    # open between connections for the life of the app. To keep sessions on a database
+    # server instead, set SPRING_DATASOURCE_URL (plus username/password) to a
+    # PostgreSQL/MySQL/MariaDB URL.
+    url: jdbc:h2:mem:support-chatbot;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  ai:
+    ollama:
+      base-url: ${OLLAMA_BASE_URL:http://localhost:11434}
+      chat:
+        options:
+          # Must be a model with tool-calling support, or conversation_search can't be used
+          model: ${OLLAMA_MODEL:qwen3.5:9b}
+    session:
+      repository:
+        jdbc:
+          # Runs the bundled schema script (CREATE TABLE IF NOT EXISTS ...) on every start.
+          # "embedded" would cover in-memory H2, but "always" also creates the tables when
+          # SPRING_DATASOURCE_URL points at an external database.
+          initialize-schema: always
+
+logging:
+  level:
+    org.springframework.ai.session: DEBUG
