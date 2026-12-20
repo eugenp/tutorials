@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.spring.cloud.eureka</groupId>
     <artifactId>spring-cloud-eureka-self-preservation</artifactId>
-    <name>spring-cloud-eureka-self-preservation</name>
     <packaging>pom</packaging>
+    <name>spring-cloud-eureka-self-preservation</name>
     <description>Spring Cloud Eureka Server Self Preservation</description>
 
     <parent>

@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>time-processor</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>time-processor</name>
     <packaging>jar</packaging>
+    <name>time-processor</name>
     <description>Demo project for Spring Boot</description>
 
     <parent>

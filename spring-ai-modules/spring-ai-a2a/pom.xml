@@ -2,6 +2,10 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <groupId>com.baeldung</groupId>
+    <artifactId>spring-ai-a2a</artifactId>
+    <version>0.0.1</version>
+    <name>spring-ai-a2a</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -9,11 +13,6 @@
         <version>0.0.1</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-
-    <groupId>com.baeldung</groupId>
-    <artifactId>spring-ai-a2a</artifactId>
-    <version>0.0.1</version>
-    <name>spring-ai-a2a</name>
 
     <dependencies>
         <dependency>
@@ -43,14 +42,17 @@
         </dependency>
     </dependencies>
 
-    <properties>
-        <java.version>21</java.version>
-        <junit-jupiter.version>6.0.3</junit-jupiter.version>
-        <spring-boot.version>4.0.6</spring-boot.version>
-        <spring-ai.version>2.0.0</spring-ai.version>
-        <spring-ai-a2a-server-config.version>0.3.0</spring-ai-a2a-server-config.version>
-        <a2a-client.version>0.3.3.Final</a2a-client.version>
-    </properties>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>${spring.boot.mainclass}</mainClass>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 
     <profiles>
         <profile>
@@ -76,16 +78,13 @@
         </profile>
     </profiles>
 
-    <build>
-        <plugins>
-            <plugin>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-maven-plugin</artifactId>
-                <configuration>
-                    <mainClass>${spring.boot.mainclass}</mainClass>
-                </configuration>
-            </plugin>
-        </plugins>
-    </build>
+    <properties>
+        <java.version>21</java.version>
+        <junit-jupiter.version>6.0.3</junit-jupiter.version>
+        <spring-boot.version>4.0.6</spring-boot.version>
+        <spring-ai.version>2.0.0</spring-ai.version>
+        <spring-ai-a2a-server-config.version>0.3.0</spring-ai-a2a-server-config.version>
+        <a2a-client.version>0.3.3.Final</a2a-client.version>
+    </properties>
 
 </project>

@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>hibernate-annotations-2</artifactId>
     <version>0.1-SNAPSHOT</version>
-    <name>hibernate-annotations-2</name>
     <packaging>jar</packaging>
+    <name>hibernate-annotations-2</name>
     <description>Hibernate annotations module, part 2</description>
 
     <parent>

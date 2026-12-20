@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>design-patterns-behavioral</artifactId>
     <version>1.0</version>
-    <name>design-patterns-behavioral</name>
     <packaging>jar</packaging>
+    <name>design-patterns-behavioral</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

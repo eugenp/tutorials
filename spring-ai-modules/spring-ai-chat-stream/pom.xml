@@ -49,12 +49,6 @@
         </dependency>
     </dependencies>
 
-    <properties>
-        <java.version>21</java.version>
-        <spring-ai.version>1.0.1</spring-ai.version>
-        <spring-boot.version>3.5.5</spring-boot.version>
-    </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -70,5 +64,11 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-ai.version>1.0.1</spring-ai.version>
+        <spring-boot.version>3.5.5</spring-boot.version>
+    </properties>
 
 </project>

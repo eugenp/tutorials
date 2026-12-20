@@ -6,9 +6,9 @@
     <groupId>com.baeldung.spring-boot-documentation</groupId>
     <artifactId>spring-boot-documentation</artifactId>
     <version>1.0.0-SNAPSHOT</version>
+    <packaging>war</packaging>
     <name>spring-boot-documentation</name>
     <description>Documentation Spring Event Driven API Using AsyncAPI and Springwolf</description>
-    <packaging>war</packaging>
 
     <parent>
         <groupId>com.baeldung.spring-boot-modules</groupId>

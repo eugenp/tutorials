@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-cloud-eureka</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>spring-cloud-eureka</name>
     <packaging>pom</packaging>
+    <name>spring-cloud-eureka</name>
     <description>Spring Cloud Eureka Server and Sample Clients</description>
 
     <parent>
@@ -26,10 +26,6 @@
         <module>spring-cloud-eureka-client2</module>
     </modules>
 
-    <properties>
-        <spring-cloud-dependencies.version>2023.0.0</spring-cloud-dependencies.version>
-    </properties>
-
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -38,5 +34,9 @@
             <scope>test</scope>
         </dependency>
     </dependencies>
+
+    <properties>
+        <spring-cloud-dependencies.version>2023.0.0</spring-cloud-dependencies.version>
+    </properties>
 
 </project>

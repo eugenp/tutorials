@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>static-analysis-modules</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>static-analysis-modules</name>
     <packaging>pom</packaging>
+    <name>static-analysis-modules</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -17,7 +17,7 @@
     <modules>
         <!-- <module>error-prone-library</module> --> <!-- requires additional configuration to be compiled due to the JVM strong encapsulation -->
         <module>infer</module>
-		<module>jspecify-nullsafety</module>
+        <module>jspecify-nullsafety</module>
     </modules>
 
     <properties>

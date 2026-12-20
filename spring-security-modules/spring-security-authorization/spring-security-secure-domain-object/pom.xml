@@ -5,11 +5,13 @@
     <version>1.0.0</version>
     <name>spring-security-secure-domain-object</name>
     <description>Spring Security Secure Domain Object</description>
+
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>spring-security-authorization</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
+
     <build>
         <plugins>
             <plugin>

@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>parent-boot-3</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>parent-boot-3</name>
     <packaging>pom</packaging>
+    <name>parent-boot-3</name>
     <description>Parent for all Spring Boot 3 modules</description>
 
     <parent>

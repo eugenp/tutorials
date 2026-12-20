@@ -6,8 +6,8 @@
     <groupId>com.baeldung.examples</groupId>
     <artifactId>slack</artifactId>
     <version>1.0</version>
-    <name>slack</name>
     <packaging>jar</packaging>
+    <name>slack</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

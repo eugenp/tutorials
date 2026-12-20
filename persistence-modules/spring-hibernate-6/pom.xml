@@ -42,13 +42,13 @@
             <artifactId>spring-data-jpa</artifactId>
             <version>${org.springframework.data.version}</version>
         </dependency>
-        
+
         <dependency>
             <groupId>org.hibernate.orm</groupId>
             <artifactId>hibernate-jcache</artifactId>
             <version>${hibernate.version}</version>
         </dependency>
-        
+
         <dependency>
             <groupId>org.apache.tomcat</groupId>
             <artifactId>tomcat-dbcp</artifactId>

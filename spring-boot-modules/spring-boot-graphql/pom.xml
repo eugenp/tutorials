@@ -4,8 +4,8 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-boot-graphql</artifactId>
-    <name>spring-boot-graphql</name>
     <packaging>war</packaging>
+    <name>spring-boot-graphql</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -91,7 +91,6 @@
             </plugin>
         </plugins>
     </build>
-
 
     <properties>
         <servlet.version>4.0.1</servlet.version>

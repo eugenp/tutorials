@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>querydsl</artifactId>
     <version>0.1-SNAPSHOT</version>
-    <name>querydsl</name>
     <packaging>jar</packaging>
+    <name>querydsl</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

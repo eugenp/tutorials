@@ -9,14 +9,15 @@
     <name>rest-express</name>
     <description>A Basic, MongoDB-backed Service Suite</description>
     <url>https://github.com/RestExpress/RestExpress-Scaffold</url>
-    <!--
-		To run the project: mvn clean package exec:java
-			* mongod must be running.
 
-		To create a project deployable assembly (zip file):
-			mvn clean package
-			mvn assembly:single
-	 -->
+    <!--
+        To run the project: mvn clean package exec:java
+            * mongod must be running.
+
+        To create a project deployable assembly (zip file):
+            mvn clean package
+            mvn assembly:single
+     -->
 
     <parent>
         <artifactId>microservices-modules</artifactId>

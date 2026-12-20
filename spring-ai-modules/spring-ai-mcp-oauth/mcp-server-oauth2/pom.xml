@@ -4,6 +4,10 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <groupId>com.baeldung.mcp</groupId>
+    <artifactId>mcp-server-oauth2</artifactId>
+    <version>1.0.0</version>
+    <name>mcp-server-oauth2</name>
 
     <parent>
         <groupId>org.springframework.boot</groupId>
@@ -11,19 +15,6 @@
         <version>3.5.4</version>
         <relativePath/>
     </parent>
-
-    <groupId>com.baeldung.mcp</groupId>
-    <artifactId>mcp-server-oauth2</artifactId>
-    <version>1.0.0</version>
-    <name>mcp-server-oauth2</name>
-
-    <properties>
-        <classmate.version>1.7.0</classmate.version>
-        <spring-ai.version>1.0.0-M7</spring-ai.version>
-        <java.version>17</java.version>
-        <spring-ai.version>1.0.0</spring-ai.version>
-        <junit-version>5.10.2</junit-version>
-    </properties>
 
     <dependencies>
         <dependency>
@@ -57,5 +48,13 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <classmate.version>1.7.0</classmate.version>
+        <spring-ai.version>1.0.0-M7</spring-ai.version>
+        <java.version>17</java.version>
+        <spring-ai.version>1.0.0</spring-ai.version>
+        <junit-version>5.10.2</junit-version>
+    </properties>
 
 </project>

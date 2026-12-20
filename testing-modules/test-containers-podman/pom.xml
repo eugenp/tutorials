@@ -3,23 +3,17 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>test-containers-podman</artifactId>
+    <version>1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+    <name>test-containers-podman</name>
+    <description>Test Containers Using Podman</description>
 
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>testing-modules</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
-
-    <artifactId>test-containers-podman</artifactId>
-    <version>1.0-SNAPSHOT</version>
-    <name>test-containers-podman</name>
-    <description>Test Containers Using Podman</description>
-    <packaging>jar</packaging>
-
-    <properties>
-        <testcontainers.version>2.0.1</testcontainers.version>
-        <redis.testcontainers.version>2.2.4</redis.testcontainers.version>
-    </properties>
 
     <dependencies>
         <dependency>
@@ -126,4 +120,9 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <testcontainers.version>2.0.1</testcontainers.version>
+        <redis.testcontainers.version>2.2.4</redis.testcontainers.version>
+    </properties>
 </project>

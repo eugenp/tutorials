@@ -4,9 +4,10 @@
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-boot-logging-logback</artifactId>
-    <name>spring-boot-logging-logback</name>
     <packaging>jar</packaging>
+    <name>spring-boot-logging-logback</name>
     <description>Demo project for Spring Boot Logging with Logback</description>
+
     <parent>
         <groupId>com.baeldung.spring-boot-modules</groupId>
         <artifactId>spring-boot-modules</artifactId>
@@ -36,7 +37,7 @@
             <groupId>org.zalando</groupId>
             <artifactId>logbook-logstash</artifactId>
             <version>${logbook-logstash.version}</version>
-         </dependency>
+        </dependency>
     </dependencies>
 
     <build>
@@ -52,5 +53,5 @@
         <logbook-spring-boot-starter.version>3.9.0</logbook-spring-boot-starter.version>
         <logstash-logback-encoder.version>7.4</logstash-logback-encoder.version>
         <logbook-logstash.version>3.9.0</logbook-logstash.version>
-    </properties> 
+    </properties>
 </project>

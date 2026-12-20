@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-jpa</artifactId>
     <version>0.1-SNAPSHOT</version>
-    <name>spring-jpa</name>
     <packaging>war</packaging>
+    <name>spring-jpa</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -16,7 +16,7 @@
 
     <dependencies>
         <!-- Spring -->
-       <dependency>
+        <dependency>
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter</artifactId>
             <version>${spring-boot.version}</version>

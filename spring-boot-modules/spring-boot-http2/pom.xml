@@ -6,11 +6,13 @@
     <version>0.0.1-SNAPSHOT</version>
     <name>spring-boot-http2</name>
     <description>Demo project for Spring Boot</description>
+
     <parent>
         <groupId>com.baeldung.spring-boot-modules</groupId>
         <artifactId>spring-boot-modules</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
+
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -27,6 +29,7 @@
             <version>${logback.version}</version>
         </dependency>
     </dependencies>
+
     <build>
         <plugins>
             <plugin>
@@ -46,6 +49,7 @@
             </plugin>
         </plugins>
     </build>
+
     <properties>
         <spring-boot.version>3.4.3</spring-boot.version>
         <logback.version>1.5.17</logback.version>

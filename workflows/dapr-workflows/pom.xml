@@ -44,7 +44,7 @@
             <scope>test</scope>
         </dependency>
     </dependencies>
-    
+
     <properties>
         <dapr.version>1.16.0</dapr.version>
     </properties>

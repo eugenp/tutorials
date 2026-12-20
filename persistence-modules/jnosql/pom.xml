@@ -6,8 +6,8 @@
     <groupId>com.baeldung.jnosql</groupId>
     <artifactId>jnosql</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>jnosql</name>
     <packaging>pom</packaging>
+    <name>jnosql</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

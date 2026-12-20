@@ -5,15 +5,17 @@
     <groupId>com.baeldung</groupId>
     <artifactId>spring-openapi-generator-api-client</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-openapi-generator-api-client</name>
     <packaging>jar</packaging>
-    <url>https://github.com/openapitools/openapi-generator</url>
+    <name>spring-openapi-generator-api-client</name>
     <description>OpenAPI Java</description>
+    <url>https://github.com/openapitools/openapi-generator</url>
+
     <scm>
         <connection>scm:git:git@github.com:openapitools/openapi-generator.git</connection>
         <developerConnection>scm:git:git@github.com:openapitools/openapi-generator.git</developerConnection>
         <url>https://github.com/openapitools/openapi-generator</url>
     </scm>
+
     <licenses>
         <license>
             <name>Unlicense</name>
@@ -21,6 +23,7 @@
             <distribution>repo</distribution>
         </license>
     </licenses>
+
     <developers>
         <developer>
             <name>OpenAPI-Generator Contributors</name>

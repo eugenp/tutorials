@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-boot-jsp</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-boot-jsp</name>
     <packaging>war</packaging>
+    <name>spring-boot-jsp</name>
 
     <parent>
         <groupId>com.baeldung.spring-boot-modules</groupId>

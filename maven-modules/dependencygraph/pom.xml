@@ -6,8 +6,8 @@
     <groupId>com.baeldung.dependencygraph</groupId>
     <artifactId>dependencygraph</artifactId>
     <version>1.0</version>
-    <name>dependencygraph</name>
     <packaging>pom</packaging>
+    <name>dependencygraph</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

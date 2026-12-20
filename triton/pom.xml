@@ -3,19 +3,13 @@
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>triton</artifactId>
 
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>parent-modules</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
-
-    <artifactId>triton</artifactId>
-
-    <properties>
-        <grpc.version>1.58.0</grpc.version>
-        <protobuf.version>3.24.0</protobuf.version>
-    </properties>
 
     <dependencies>
         <!-- gRPC & Protobuf Dependencies -->
@@ -38,7 +32,7 @@
             <groupId>javax.annotation</groupId>
             <artifactId>javax.annotation-api</artifactId>
             <version>1.3.2</version>
-        </dependency>     
+        </dependency>
     </dependencies>
 
     <build>
@@ -50,7 +44,7 @@
                 <version>1.7.1</version>
             </extension>
         </extensions>
-        
+
         <plugins>
             <!-- Compiles the .proto files in src/main/proto into Java classes -->
             <plugin>
@@ -73,4 +67,9 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <grpc.version>1.58.0</grpc.version>
+        <protobuf.version>3.24.0</protobuf.version>
+    </properties>
 </project>

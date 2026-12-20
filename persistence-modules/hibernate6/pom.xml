@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.hibernate6</groupId>
     <artifactId>hibernate6</artifactId>
-    <name>hibernate6</name>
     <packaging>jar</packaging>
+    <name>hibernate6</name>
     <description>Demo Application to demonstrate JFR events generated from hibernate.</description>
 
     <parent>
