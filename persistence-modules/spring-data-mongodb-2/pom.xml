@@ -80,13 +80,6 @@
         </dependency>
     </dependencies>
 
-    <properties>
-        <org.springframework.data.version>3.0.3.RELEASE</org.springframework.data.version>
-        <mongodb-driver.version>4.0.5</mongodb-driver.version>
-        <embed.mongo.version>3.2.6</embed.mongo.version>
-        <spring-boot-starter-data-mongodb-version>3.3.1</spring-boot-starter-data-mongodb-version>
-        <querydsl.version>5.0.0</querydsl.version>
-    </properties>
     <build>
         <plugins>
             <plugin>
@@ -121,4 +114,12 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <org.springframework.data.version>3.0.3.RELEASE</org.springframework.data.version>
+        <mongodb-driver.version>4.0.5</mongodb-driver.version>
+        <embed.mongo.version>3.2.6</embed.mongo.version>
+        <spring-boot-starter-data-mongodb-version>3.3.1</spring-boot-starter-data-mongodb-version>
+        <querydsl.version>5.0.0</querydsl.version>
+    </properties>
 </project>

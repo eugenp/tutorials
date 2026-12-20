@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>maven-modules</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>maven-modules</name>
     <packaging>pom</packaging>
+    <name>maven-modules</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -31,7 +31,7 @@
         <module>maven-copy-files</module>
         <module>maven-custom-plugin</module>
         <module>maven-dependency</module>
-<!--        <module>maven-exec-plugin</module>--> <!-- failing after upgrading to jdk17--> <!-- JAVA-42059 -->
+        <!--        <module>maven-exec-plugin</module>--> <!-- failing after upgrading to jdk17--> <!-- JAVA-42059 -->
         <module>maven-generate-war</module>
         <module>maven-integration-test</module>
         <module>maven-jvm-args</module>
@@ -61,7 +61,7 @@
         <module>resume-from</module>
         <module>maven-multiple-repositories</module>
         <!-- Commented out maven-toolchains due to missing tools on build server -->
-<!--        <module>maven-toolchains</module>-->
+        <!--        <module>maven-toolchains</module>-->
     </modules>
 
     <dependencyManagement>

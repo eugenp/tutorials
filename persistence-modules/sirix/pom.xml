@@ -6,8 +6,8 @@
     <groupId>io.sirix</groupId>
     <artifactId>sirix</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>sirix</name>
     <packaging>jar</packaging>
+    <name>sirix</name>
     <url>http://maven.apache.org</url>
 
     <parent>

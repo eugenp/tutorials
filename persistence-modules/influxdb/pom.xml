@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>influxdb</artifactId>
     <version>0.1-SNAPSHOT</version>
-    <name>influxdb</name>
     <packaging>jar</packaging>
+    <name>influxdb</name>
     <description>InfluxDB SDK Tutorial</description>
 
     <parent>

@@ -4,8 +4,8 @@
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>vertical-slice-architecture</artifactId>
-    <name>vertical-slice-architecture</name>
     <packaging>jar</packaging>
+    <name>vertical-slice-architecture</name>
     <description>Vertical Slice Architecture Examples</description>
 
     <parent>

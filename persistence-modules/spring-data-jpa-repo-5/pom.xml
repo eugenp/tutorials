@@ -8,17 +8,17 @@
     <version>0.0.1-SNAPSHOT</version>
     <packaging>pom</packaging>
 
-    <modules>
-        <module>spring-data-jpa-aot</module>
-        <module>spring-data-jpa-aot-repository</module>
-        <module>spring-data-jpa-not-aot</module>
-    </modules>
-
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
         <version>3.4.13</version>
     </parent>
+
+    <modules>
+        <module>spring-data-jpa-aot</module>
+        <module>spring-data-jpa-aot-repository</module>
+        <module>spring-data-jpa-not-aot</module>
+    </modules>
 
     <properties>
         <java.version>21</java.version>

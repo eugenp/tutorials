@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.web</groupId>
     <artifactId>spring-boot-rest</artifactId>
-    <name>spring-boot-rest</name>
     <packaging>war</packaging>
+    <name>spring-boot-rest</name>
     <description>Spring Boot Rest Module</description>
 
     <parent>

@@ -2,6 +2,8 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <artifactId>spring-ai-agent-skills</artifactId>
+    <name>spring-ai-agent-skills</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -9,9 +11,6 @@
         <version>0.0.1</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-
-    <artifactId>spring-ai-agent-skills</artifactId>
-    <name>spring-ai-agent-skills</name>
 
     <dependencies>
         <dependency>
@@ -41,17 +40,6 @@
         </dependency>
     </dependencies>
 
-    <properties>
-        <java.version>21</java.version>
-        <spring-boot.version>4.0.6</spring-boot.version>
-        <spring-ai.version>2.0.0</spring-ai.version>
-        <spring-ai-agent-utils.version>0.10.0</spring-ai-agent-utils.version>
-        <!-- Baeldung parent pins junit to 5.11.0-M2, which lacks
-             ExtensionContext.Store.computeIfAbsent required by spring-test 7.0.7.
-             Realign with Spring Boot 4.0.6's managed JUnit version. -->
-        <junit-jupiter.version>6.0.3</junit-jupiter.version>
-    </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -63,5 +51,16 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-boot.version>4.0.6</spring-boot.version>
+        <spring-ai.version>2.0.0</spring-ai.version>
+        <spring-ai-agent-utils.version>0.10.0</spring-ai-agent-utils.version>
+        <!-- Baeldung parent pins junit to 5.11.0-M2, which lacks
+             ExtensionContext.Store.computeIfAbsent required by spring-test 7.0.7.
+             Realign with Spring Boot 4.0.6's managed JUnit version. -->
+        <junit-jupiter.version>6.0.3</junit-jupiter.version>
+    </properties>
 
 </project>

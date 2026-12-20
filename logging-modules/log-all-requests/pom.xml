@@ -52,8 +52,8 @@
         </plugins>
     </build>
 
-	<properties>
-		<java.version>17</java.version>
-	</properties>
+    <properties>
+        <java.version>17</java.version>
+    </properties>
 
 </project>

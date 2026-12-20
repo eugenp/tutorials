@@ -14,13 +14,6 @@
         <relativePath/>
     </parent>
 
-    <properties>
-        <java.version>17</java.version>
-        <groupId>com.baeldung</groupId>
-        <spring-boot.version>4.0.3</spring-boot.version>
-        <spring-security.version>7.0.0</spring-security.version>
-    </properties>
-
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -64,5 +57,12 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>17</java.version>
+        <groupId>com.baeldung</groupId>
+        <spring-boot.version>4.0.3</spring-boot.version>
+        <spring-security.version>7.0.0</spring-security.version>
+    </properties>
 
 </project>

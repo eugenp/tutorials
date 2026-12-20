@@ -6,8 +6,8 @@
     <groupId>com.baeldung.spring.cloud</groupId>
     <artifactId>spring-cloud-data-flow-batch-job</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>spring-cloud-data-flow-batch-job</name>
     <packaging>jar</packaging>
+    <name>spring-cloud-data-flow-batch-job</name>
     <description>Demo project for Spring Boot</description>
 
     <parent>

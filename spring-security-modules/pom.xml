@@ -34,7 +34,7 @@
         <module>spring-security-web-angular</module>
         <module>spring-security-web-boot-1</module>
         <module>spring-security-web-boot-2</module>
-         <module>spring-security-web-boot-3</module>
+        <module>spring-security-web-boot-3</module>
         <module>spring-security-web-boot-4</module>
         <module>spring-security-web-boot-5</module>
         <module>spring-security-web-digest-auth</module>
@@ -70,7 +70,7 @@
 
     <build>
         <plugins>
-           <plugin>
+            <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <configuration>
@@ -78,7 +78,7 @@
                         <arg>-parameters</arg>
                     </compilerArgs>
                 </configuration>
-           </plugin>
+            </plugin>
         </plugins>
     </build>
 

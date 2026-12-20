@@ -6,8 +6,8 @@
     <groupId>org.baeldung</groupId>
     <artifactId>gatling-java</artifactId>
     <version>1.0-SNAPSHOT</version>
-    <name>gatling-java</name>
     <packaging>jar</packaging>
+    <name>gatling-java</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

@@ -4,8 +4,8 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>jte</artifactId>
-    <name>jte</name>
     <packaging>jar</packaging>
+    <name>jte</name>
     <description>Spring Java Templates Module - JTE</description>
 
     <parent>

@@ -12,10 +12,6 @@
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <properties>
-        <lombok.version>1.18.30</lombok.version>
-    </properties>
-
     <dependencies>
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -46,5 +42,9 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <lombok.version>1.18.30</lombok.version>
+    </properties>
 
 </project>

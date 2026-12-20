@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-backend-service</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>spring-backend-service</name>
     <packaging>jar</packaging>
+    <name>spring-backend-service</name>
 
     <parent>
         <artifactId>spring-cloud-gateway-3</artifactId>

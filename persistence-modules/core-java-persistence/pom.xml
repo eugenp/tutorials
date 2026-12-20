@@ -6,8 +6,8 @@
     <groupId>com.baeldung.core-java-persistence</groupId>
     <artifactId>core-java-persistence</artifactId>
     <version>0.1.0-SNAPSHOT</version>
-    <name>core-java-persistence</name>
     <packaging>jar</packaging>
+    <name>core-java-persistence</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

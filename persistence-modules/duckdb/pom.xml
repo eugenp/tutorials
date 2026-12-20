@@ -13,11 +13,6 @@
         <version>1.0.0-SNAPSHOT</version>
     </parent>
 
-    <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <duckdb.version>0.10.0</duckdb.version>
-    </properties>
-
     <dependencies>
         <dependency>
             <groupId>org.duckdb</groupId>
@@ -25,5 +20,10 @@
             <version>${duckdb.version}</version>
         </dependency>
     </dependencies>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <duckdb.version>0.10.0</duckdb.version>
+    </properties>
 
 </project>

@@ -3,8 +3,8 @@
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>design-patterns-creational-2</artifactId>
-    <name>design-patterns-creational-2</name>
     <packaging>jar</packaging>
+    <name>design-patterns-creational-2</name>
 
     <parent>
         <artifactId>patterns-modules</artifactId>

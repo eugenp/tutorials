@@ -3,14 +3,9 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung</groupId>
     <artifactId>trivia-service</artifactId>
-    <packaging>war</packaging>
     <version>0.0.1-SNAPSHOT</version>
+    <packaging>war</packaging>
     <name>trivia-service</name>
-
-    <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>17</maven.compiler.release>
-    </properties>
 
     <dependencyManagement>
         <dependencies>
@@ -118,4 +113,9 @@
 
         <finalName>trivia-webservice</finalName>
     </build>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>17</maven.compiler.release>
+    </properties>
 </project>

@@ -5,11 +5,13 @@
     <version>1.0.0</version>
     <name>spring-security-noauth-nodependencies</name>
     <description>Disable Spring Security</description>
+
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>spring-disable-security</artifactId>
         <version>0.0.1-SNAPSHOT</version>
     </parent>
+
     <build>
         <plugins>
             <plugin>

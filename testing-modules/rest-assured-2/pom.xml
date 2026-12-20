@@ -176,7 +176,7 @@
                         <arg>-parameters</arg>
                     </compilerArgs>
                 </configuration>
-           </plugin>
+            </plugin>
         </plugins>
     </build>
 

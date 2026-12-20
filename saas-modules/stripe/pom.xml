@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.stripe</groupId>
     <artifactId>stripe</artifactId>
-    <name>stripe</name>
     <packaging>jar</packaging>
+    <name>stripe</name>
     <description>Demo project for Stripe API</description>
 
     <parent>

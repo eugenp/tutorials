@@ -97,7 +97,6 @@
         </plugins>
     </build>
 
-
     <properties>
         <java.version>17</java.version>
         <testcontainers-bom.version>1.17.2</testcontainers-bom.version>

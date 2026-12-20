@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <artifactId>orientdb</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>orientdb</name>
     <packaging>jar</packaging>
+    <name>orientdb</name>
     <description>introduction to the OrientDB Java APIs</description>
 
     <parent>

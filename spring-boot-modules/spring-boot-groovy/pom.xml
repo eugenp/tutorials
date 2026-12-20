@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.app</groupId>
     <artifactId>spring-boot-groovy</artifactId>
-    <name>spring-boot-groovy</name>
     <packaging>war</packaging>
+    <name>spring-boot-groovy</name>
     <description>Spring Boot Todo Application with Groovy</description>
 
     <parent>

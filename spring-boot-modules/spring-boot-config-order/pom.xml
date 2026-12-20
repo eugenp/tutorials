@@ -6,8 +6,8 @@
     <groupId>com.baeldung.springbootconfigorder</groupId>
     <artifactId>spring-boot-config-order</artifactId>
     <version>1.0</version>
-    <name>spring-boot-config-order</name>
     <packaging>jar</packaging>
+    <name>spring-boot-config-order</name>
 
     <parent>
         <groupId>com.baeldung.spring-boot-modules</groupId>

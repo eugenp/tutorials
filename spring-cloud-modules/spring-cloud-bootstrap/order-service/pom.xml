@@ -6,8 +6,8 @@
     <groupId>com.baeldung.orderservice</groupId>
     <artifactId>order-service</artifactId>
     <version>1.0.0-SNAPSHOT</version>
-    <name>order-service</name>
     <packaging>pom</packaging>
+    <name>order-service</name>
 
     <parent>
         <groupId>com.baeldung</groupId>

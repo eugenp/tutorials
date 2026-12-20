@@ -4,15 +4,17 @@
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <artifactId>spring-swagger-codegen-api-client</artifactId>
-    <name>spring-swagger-codegen-api-client</name>
     <packaging>jar</packaging>
-    <url>https://github.com/swagger-api/swagger-codegen</url>
+    <name>spring-swagger-codegen-api-client</name>
     <description>Swagger Java</description>
+    <url>https://github.com/swagger-api/swagger-codegen</url>
+
     <scm>
         <connection>scm:git:git@github.com:swagger-api/swagger-codegen.git</connection>
         <developerConnection>scm:git:git@github.com:swagger-api/swagger-codegen.git</developerConnection>
         <url>https://github.com/swagger-api/swagger-codegen</url>
     </scm>
+
     <licenses>
         <license>
             <name>Unlicense</name>
@@ -20,6 +22,7 @@
             <distribution>repo</distribution>
         </license>
     </licenses>
+
     <developers>
         <developer>
             <name>Swagger</name>

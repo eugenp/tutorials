@@ -5,8 +5,8 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.baeldung.web</groupId>
     <artifactId>spring-java-templates</artifactId>
-    <name>spring-java-templates</name>
     <packaging>pom</packaging>
+    <name>spring-java-templates</name>
     <description>Spring Java Templates Module</description>
 
     <parent>

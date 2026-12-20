@@ -2,6 +2,10 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
+    <groupId>com.baeldung</groupId>
+    <artifactId>spring-ai-introduction</artifactId>
+    <version>0.0.1</version>
+    <name>spring-ai-introduction</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
@@ -9,11 +13,6 @@
         <version>0.0.1</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
-
-    <groupId>com.baeldung</groupId>
-    <artifactId>spring-ai-introduction</artifactId>
-    <version>0.0.1</version>
-    <name>spring-ai-introduction</name>
 
     <dependencies>
         <dependency>
@@ -32,11 +31,6 @@
         </dependency>
     </dependencies>
 
-    <properties>
-        <java.version>21</java.version>
-        <spring-ai.version>1.0.1</spring-ai.version>
-    </properties>
-
     <build>
         <plugins>
             <plugin>
@@ -45,5 +39,10 @@
             </plugin>
         </plugins>
     </build>
+
+    <properties>
+        <java.version>21</java.version>
+        <spring-ai.version>1.0.1</spring-ai.version>
+    </properties>
 
 </project>

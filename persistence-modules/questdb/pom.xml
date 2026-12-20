@@ -4,19 +4,14 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>org.baeldung</groupId>
     <artifactId>questdb</artifactId>
-    <name>questdb</name>
     <version>0.0.1-SNAPSHOT</version>
+    <name>questdb</name>
 
     <parent>
         <groupId>com.baeldung</groupId>
         <artifactId>persistence-modules</artifactId>
         <version>1.0.0-SNAPSHOT</version>
     </parent>
-
-    <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <questdb.version>7.0.0</questdb.version>
-    </properties>
 
     <dependencies>
         <dependency>
@@ -25,4 +20,9 @@
             <version>${questdb.version}</version>
         </dependency>
     </dependencies>
+
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <questdb.version>7.0.0</questdb.version>
+    </properties>
 </project>
