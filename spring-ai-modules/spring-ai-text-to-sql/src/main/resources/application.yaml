@@ -4,7 +4,8 @@ spring:
       api-key: ${ANTHROPIC_API_KEY}
       chat:
         options:
-          model: claude-opus-4-20250514
+          model: claude-opus-4-8
+          temperature: 1.0
 
 logging:
   level:
