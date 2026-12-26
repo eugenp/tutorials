@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+     
+    <parent>
+        <groupId>com.baeldung</groupId>
+        <artifactId>spring-ai-modules-2</artifactId>
+        <version>0.0.1</version>
+        <relativePath>../pom.xml</relativePath>
+    </parent>
+
+    <artifactId>spring-ai-oracle-genai</artifactId>
+    <name>spring-ai-oracle-genai</name>
+    
+    <properties>
+        <spring-ai-oracle.version>2.0.1</spring-ai-oracle.version>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.oracle.spring.ai</groupId>
+            <artifactId>spring-ai-starter-model-oracle</artifactId>
+            <version>${spring-ai-oracle.version}</version>
+        </dependency>
+
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+</project>
