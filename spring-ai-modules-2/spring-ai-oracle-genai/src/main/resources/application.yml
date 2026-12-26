@@ -3,17 +3,17 @@ spring:
     oci:
       genai:
         authentication-type: file
-        config-file: ${OCI_CONFIG_FILE:~/.oci/config}
+        config-file: ${OCI_CONFIG_FILE:${user.home}/.oci/config}
         profile: ${OCI_PROFILE:DEFAULT}
         region: ${OCI_REGION:us-chicago-1}
         chat:
-          model: cohere.command-r-plus-08-2024
+          model: cohere.command-a-03-2025
           compartment-id: ${OCI_COMPARTMENT_ID}
           serving-mode: on-demand
           temperature: 0.7
           max-tokens: 500
         embedding:
-          model: cohere.embed-english-v3.0
+          model: cohere.embed-v4.0
           compartment-id: ${OCI_COMPARTMENT_ID}
           serving-mode: on-demand
           dimensions: 1024
