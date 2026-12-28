@@ -78,7 +78,7 @@ public class JcabiAspectJ {
     public static String cacheExchangeRates() {
         String result = null;
         try {
-            URL exchangeRateUrl = new URI("https://api.exchangeratesapi.io/latest").toURL();
+            URL exchangeRateUrl = new URI("https://allratestoday.com/api/compat/exchangeratesapi/latest").toURL();
             URLConnection con = exchangeRateUrl.openConnection();
             BufferedReader in = new BufferedReader(new InputStreamReader(con.getInputStream()));
             result = in.readLine();
